@@ -1,0 +1,11 @@
+.employeeDocumentsContainer{
+    display:flex;
+    flex-direction: row;
+    gap:10px;
+    width:100%;
+}
+.rightside{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
